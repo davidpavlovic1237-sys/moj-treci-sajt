@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pavlovic Design | Logo Studio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ff3030;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff3030;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 8vw, 85px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ff3030;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 16px 35px;
+    background: #ff3030;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #cc1717;
+    transform: translateY(-4px);
+}
+
+section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+section h2 span {
+    color: #ff3030;
+}
+
+.about p {
+    color: #aaa;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.project {
+    background: #151515;
+    border: 1px solid #292929;
+    padding: 50px 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    border-color: #ff3030;
+}
+
+.project h3 {
+    color: #ff3030;
+    margin-bottom: 12px;
+}
+
+.project p {
+    color: #aaa;
+}
+
+.contact p {
+    color: #aaa;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid #222;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PAVLOVIĆ.</div>
+    <nav>
+        <a href="#home">Početna</a>
+        <a href="#about">O meni</a>
+        <a href="#projects">Radovi</a>
+        <a href="#contact">Kontakt</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>WE CREATE <span>BRANDS.</span></h1>
+    <p>Pravimo moderne, kreativne i profesionalne vizuelne identitete koji ostavljaju utisak.</p>
+    <a href="#projects" class="btn">Pogledaj radove</a>
+</div>
+
+<section class="about" id="about">
+    <h2>O <span>meni</span></h2>
+    <p>
+        Dobrodošli u Pavlović Design.
+        Bavimo se kreativnim dizajnom i izradom logotipa.
+        Naš cilj je da svaki brend dobije jedinstven i profesionalan izgled.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Naši <span>radovi</span></h2>
+
+    <div class="projects">
+        <div class="project">
+            <h3>FLOWER DESIGN</h3>
+            <p>Moderan dizajn za cvećare.</p>
+        </div>
+
+        <div class="project">
+            <h3>BARBER STUDIO</h3>
+            <p>Profesionalni barber identitet.</p>
+        </div>
+
+        <div class="project">
+            <h3>BUSINESS LOGO</h3>
+            <p>Jedinstven identitet za biznise.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Hajde da napravimo nešto <span>posebno.</span></h2>
+    <p>Kontaktiraj nas za svoj novi logo.</p>
+    <a href="mailto:tvojemail@gmail.com" class="btn">
+        Kontaktiraj nas
+    </a>
+</section>
+
+<footer>
+    © 2026 Pavlović Design. All rights reserved.
+</footer>
+
+</body>
+</html>
